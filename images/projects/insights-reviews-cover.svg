@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#0f1525"/>
+      <stop offset="45%" stop-color="#080d1a"/>
+      <stop offset="100%" stop-color="#04060d"/>
+    </radialGradient>
+    <linearGradient id="gAmber" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#6366f1"/></linearGradient>
+    <linearGradient id="gCyan" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="gPink" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f472b6"/><stop offset="100%" stop-color="#ec4899"/></linearGradient>
+    <linearGradient id="gPurple" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c084fc"/><stop offset="100%" stop-color="#a855f7"/></linearGradient>
+    <linearGradient id="gSunset" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fbbf24"/><stop offset="50%" stop-color="#f472b6"/><stop offset="100%" stop-color="#818cf8"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="15" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowSoft"><feGaussianBlur stdDeviation="30" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowHeavy"><feGaussianBlur stdDeviation="60" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="2400" height="1320" fill="url(#bg)"/>
+  <!-- 环境光 -->
+  <circle cx="660" cy="510" r="420" fill="#f59e0b" opacity="0.04" filter="url(#glowHeavy)"/>
+  <circle cx="1740" cy="540" r="390" fill="#6366f1" opacity="0.04" filter="url(#glowHeavy)"/>
+  <circle cx="1200" cy="840" r="300" fill="#f472b6" opacity="0.03" filter="url(#glowHeavy)"/>
+  <!-- 点阵 -->
+  <g opacity="0.05">
+    <pattern id="dots" x="0" y="0" width="105" height="105" patternUnits="userSpaceOnUse">
+      <circle cx="52" cy="52" r="3" fill="#fff"/>
+    </pattern>
+    <rect width="2400" height="1320" fill="url(#dots)"/>
+  </g>
+  <!-- 放大镜中心 -->
+  <g transform="translate(1200,510)" filter="url(#glow)">
+    <line x1="114" y1="114" x2="204" y2="204" stroke="url(#gBlue)" stroke-width="24" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="0" cy="0" r="168" fill="none" stroke="url(#gBlue)" stroke-width="10.5" opacity="0.75"/>
+    <circle cx="0" cy="0" r="150" fill="url(#gBlue)" opacity="0.06"/>
+    <line x1="-60" y1="0" x2="60" y2="0" stroke="rgba(129,140,248,0.4)" stroke-width="4.5"/>
+    <line x1="0" y1="-60" x2="0" y2="60" stroke="rgba(129,140,248,0.4)" stroke-width="4.5"/>
+    <circle cx="0" cy="0" r="84" fill="none" stroke="rgba(129,140,248,0.2)" stroke-width="3" stroke-dasharray="18,12"/>
+  </g>
+  <!-- 星级评分 -->
+  <g transform="translate(1200,825)" filter="url(#glow)">
+    <g opacity="0.85"><polygon points="0,-48 15,-15 51,-15 24,6 33,42 0,24 -33,42 -24,6 -51,-15 -15,-15" fill="url(#gAmber)"/></g>
+    <g opacity="0.65"><polygon points="114,-48 129,-15 165,-15 138,6 147,42 114,24 81,42 90,6 63,-15 99,-15" fill="url(#gAmber)"/></g>
+    <g opacity="0.45"><polygon points="228,-48 243,-15 279,-15 252,6 261,42 228,24 195,42 204,6 177,-15 213,-15" fill="url(#gAmber)"/></g>
+    <g opacity="0.25"><polygon points="342,-48 357,-15 393,-15 366,6 375,42 342,24 309,42 318,6 291,-15 327,-15" fill="url(#gAmber)"/></g>
+    <g opacity="0.1"><polygon points="456,-48 471,-15 507,-15 480,6 489,42 456,24 423,42 432,6 405,-15 441,-15" fill="url(#gAmber)"/></g>
+  </g>
+  <!-- 产品对比卡 -->
+  <g transform="translate(330,285)">
+    <rect x="0" y="0" width="285" height="225" rx="30" fill="rgba(129,140,248,0.05)" stroke="rgba(129,140,248,0.2)" stroke-width="3.6"/>
+    <rect x="42" y="48" width="201" height="18" rx="9" fill="url(#gBlue)" opacity="0.35"/>
+    <rect x="42" y="90" width="150" height="13.5" rx="6" fill="url(#gBlue)" opacity="0.2"/>
+    <rect x="42" y="126" width="114" height="13.5" rx="6" fill="url(#gBlue)" opacity="0.15"/>
+    <circle cx="225" cy="54" r="24" fill="url(#gCyan)" opacity="0.25"/>
+  </g>
+  <g transform="translate(1785,285)">
+    <rect x="0" y="0" width="285" height="225" rx="30" fill="rgba(192,132,252,0.05)" stroke="rgba(192,132,252,0.2)" stroke-width="3.6"/>
+    <rect x="42" y="48" width="201" height="18" rx="9" fill="url(#gPurple)" opacity="0.35"/>
+    <rect x="42" y="90" width="165" height="13.5" rx="6" fill="url(#gPurple)" opacity="0.2"/>
+    <rect x="42" y="126" width="126" height="13.5" rx="6" fill="url(#gPurple)" opacity="0.15"/>
+    <circle cx="225" cy="54" r="24" fill="url(#gPink)" opacity="0.25"/>
+  </g>
+  <!-- VS 分隔 -->
+  <g transform="translate(1200,396)">
+    <rect x="-54" y="-48" width="108" height="96" rx="48" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="2.4"/>
+    <text x="0" y="18" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="42" font-weight="800" fill="#fff" opacity="0.3">VS</text>
+  </g>
+  <!-- 对勾徽章 -->
+  <g transform="translate(1110,900)" opacity="0.35">
+    <circle cx="0" cy="0" r="36" fill="#34d399" opacity="0.15" stroke="#34d399" stroke-width="3.6"/>
+    <path d="M-15,0 L-6,12 L18,-12" fill="none" stroke="#34d399" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(1290,900)" opacity="0.25">
+    <circle cx="0" cy="0" r="36" fill="#f59e0b" opacity="0.12" stroke="#f59e0b" stroke-width="3.6"/>
+    <path d="M-15,0 L-6,12 L18,-12" fill="none" stroke="#f59e0b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- 星光 -->
+  <g opacity="0.5">
+    <circle cx="960" cy="300" r="4.5" fill="#fbbf24" filter="url(#glow)"/>
+    <circle cx="1500" cy="390" r="4.5" fill="#818cf8" filter="url(#glow)"/>
+    <circle cx="540" cy="750" r="4.5" fill="#f472b6" filter="url(#glow)"/>
+    <circle cx="1860" cy="780" r="4.5" fill="#22d3ee" filter="url(#glow)"/>
+  </g>
+  <!-- 标签 -->
+  <text x="1200" y="1224" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="45" font-weight="700" fill="url(#gSunset)" opacity="0.55" letter-spacing="24">PRODUCT REVIEW</text>
+  <line x1="1005" y1="1248" x2="1395" y2="1248" stroke="url(#gSunset)" stroke-width="1.5" opacity="0.2"/>
+</svg>

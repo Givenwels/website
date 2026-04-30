@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Coding：雷霆战机</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:#0a0f1a;color:#c8d6e5;line-height:1.8}
+.doc-page{max-width:820px;margin:0 auto;padding:40px 24px 60px;min-height:100vh}
+.doc-hero{text-align:center;padding:48px 0 36px}
+.doc-hero h1{font-size:38px;font-weight:800;background:linear-gradient(135deg,#5aa9ff,#00d4ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:12px}
+.doc-hero .subtitle{font-size:15px;color:#6b7d95}
+.play-btn-wrapper{text-align:center;margin:20px 0 36px}
+.play-btn{display:inline-block;padding:18px 56px;font-size:22px;font-weight:700;color:#fff;background:linear-gradient(135deg,#2563eb,#0891b2);border:none;border-radius:14px;cursor:pointer;transition:all .3s ease;box-shadow:0 4px 24px rgba(37,99,235,.4);letter-spacing:2px;text-decoration:none}
+.play-btn:hover{transform:translateY(-2px);box-shadow:0 8px 36px rgba(37,99,235,.55);background:linear-gradient(135deg,#3b82f6,#06b6d4)}
+.doc-section{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:32px;margin-bottom:24px}
+.doc-section h2{font-size:22px;font-weight:700;color:#5aa9ff;margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid rgba(90,169,255,.2)}
+.doc-section h3{font-size:17px;font-weight:700;color:#8ab4f8;margin:20px 0 10px}
+.doc-section p{margin-bottom:12px;color:#a9b7cc}
+.prompt-block{background:rgba(0,0,0,.3);border-left:3px solid #5aa9ff;border-radius:0 8px 8px 0;padding:16px 20px;margin:12px 0}
+.prompt-block .role{color:#f59e0b;font-weight:600;margin-bottom:4px}
+.prompt-block .content{color:#94a3b8;font-size:14px}
+.prompt-tag{display:inline-block;background:rgba(90,169,255,.15);color:#5aa9ff;padding:2px 10px;border-radius:4px;font-size:13px;font-weight:600;margin-right:6px;margin-bottom:4px}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:12px}
+.feature-item{background:rgba(255,255,255,.05);border-radius:10px;padding:16px;text-align:center;font-size:14px;color:#a9b7cc;border:1px solid rgba(255,255,255,.06)}
+.feature-item .icon{font-size:28px;display:block;margin-bottom:6px}
+.game-full{display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;background:#000;z-index:1000}
+.game-full.on{display:flex;justify-content:center;align-items:center}
+#gc{display:block}
+.back-btn{position:fixed;top:16px;left:16px;z-index:1010;padding:8px 18px;font-size:14px;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;cursor:pointer;backdrop-filter:blur(8px);display:none}
+.back-btn.on{display:block}
+.back-btn:hover{background:rgba(255,255,255,.2)}
+@media(max-width:600px){.doc-page{padding:24px 16px 40px}.doc-hero h1{font-size:28px}.play-btn{padding:14px 36px;font-size:18px}.doc-section{padding:20px}}
+</style>
+</head>
+<body>
+<div class="doc-page" id="dp">
+<div class="doc-hero"><h1>AI Coding：雷霆战机</h1><p class="subtitle">用 AI 辅助完成的 HTML 网页小游戏 — 需求拆解 · 提示词设计 · 代码迭代 · 项目集成</p></div>
+<div class="play-btn-wrapper"><a class="play-btn" href="javascript:startGame()">🎮 点击试玩</a></div>
+<div class="doc-section"><h2>📖 项目简介</h2><p>本项目是一次 <strong>AI Coding</strong> 尝试。我通过自然语言描述需求，借助 AI 工具生成并迭代 HTML、CSS 和 JavaScript 代码，最终完成了一个可运行的网页射击小游戏。</p><p>这个项目重点展示的不是游戏本身，而是我使用 AI 工具进行<strong>需求拆解、提示词设计、代码生成、运行调试和项目集成</strong>的完整过程。</p></div>
+<div class="doc-section"><h2>🎯 项目背景</h2><p>好久没玩射击类游戏了，曾经非常喜欢一款雷霆战机游戏。这个游戏如今已经停服，心中总是有些感怀。虽然这款游戏并非顶级大作，但它恰好能够体现我对 AI Coding 的理解和实践。</p></div>
+<div class="doc-section"><h2>🛠️ 设计过程</h2><p>以下操作软件为 <strong>Trae</strong>。</p><h3>2.1 Prompt 拆解</h3><p>我们先按照 RASCEF 框架进行拆解，明确想要实现的目的：</p>
+<div class="prompt-block"><div class="role"><span class="prompt-tag">Role</span> 角色设定</div><div class="content">你是一个年薪百万的程序员，擅长写各种游戏。下面你将会有一个开发飞机大战游戏的任务。</div></div>
+<div class="prompt-block"><div class="role"><span class="prompt-tag">Action</span> 行动指令</div><div class="content">你需要完美地实现这个开发任务，做自己擅长的事，发挥自己最大的能力。</div></div>
+<div class="prompt-block"><div class="role"><span class="prompt-tag">Steps</span> 步骤约束</div><div class="content">你先从 UI 设计界面开始，设计完整框架之后，再去补充各项事情的细节。</div></div>
+<div class="prompt-block"><div class="role"><span class="prompt-tag">Context</span> 背景故事</div><div class="content">背景是我小孩病了，非常想玩这个游戏，你能够满足他的愿望吗？</div></div>
+<div class="prompt-block"><div class="role"><span class="prompt-tag">Example</span> 参考示例</div><div class="content">参考雷霆战机及其他射击类游戏，完成这个操作。</div></div>
+<div class="prompt-block"><div class="role"><span class="prompt-tag">Format</span> 输出格式</div><div class="content">以结构化的形式完成这个操作，每一个部分领域单独拆解。</div></div>
+<h3>2.2 Prompt 最终稿</h3><div class="prompt-block" style="border-left-color:#f59e0b"><div class="content" style="font-size:15px;color:#c8d6e5">"你是一位年薪百万的程序员，擅长开发各种游戏。现在公司交给你了一项任务，就是要开发雷霆战机这种射击游戏。你必须要把这个游戏做好，我非常相信你。顺便你把这个游戏给我分步进行操作，一步一步来，最后在所有东西整理完毕后，再次检查这个游戏是否存在错误问题。"</div></div></div>
+<div class="doc-section"><h2>✨ 成果展示</h2><div class="feature-grid">
+<div class="feature-item"><span class="icon">⚡</span>大招系统</div><div class="feature-item"><span class="icon">🔫</span>武器升级</div><div class="feature-item"><span class="icon">💣</span>炸弹道具</div><div class="feature-item"><span class="icon">❤️</span>血量回复</div>
+<div class="feature-item"><span class="icon">👾</span>BOSS 关卡</div><div class="feature-item"><span class="icon">🎵</span>音效系统</div><div class="feature-item"><span class="icon">🖱️</span>鼠标/键盘双操控</div><div class="feature-item"><span class="icon">🌌</span>星空粒子背景</div></div></div>
+<div class="play-btn-wrapper" style="margin-top:36px"><a class="play-btn" href="javascript:startGame()">🎮 点击试玩</a></div>
+</div>
+<div class="game-full" id="gf"><button class="back-btn" id="bb" onclick="exitGame()">← 返回文档</button><canvas id="gc"></canvas></div>
+<script>
+function startGame() {
+  document.getElementById('gf').classList.add('on');
+  document.getElementById('bb').classList.add('on');
+  document.getElementById('dp').style.display = 'none';
+  var iframe = document.createElement('iframe');
+  iframe.src = 'plane-war-game.html';
+  iframe.id = 'game-iframe';
+  iframe.style.cssText = 'width:100%;height:100vh;border:none;display:block';
+  iframe.allow = 'autoplay';
+  document.getElementById('gf').appendChild(iframe);
+  document.getElementById('gc').style.display = 'none';
+  iframe.onload = function() { iframe.contentWindow.focus(); };
+}
+
+function exitGame() {
+  var iframe = document.getElementById('game-iframe');
+  if (iframe) iframe.remove();
+  document.getElementById('gf').classList.remove('on');
+  document.getElementById('bb').classList.remove('on');
+  document.getElementById('dp').style.display = '';
+  document.getElementById('gc').style.display = '';
+}
+</script>

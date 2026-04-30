@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morgan | 个人主页</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light">
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">Morgan<span>.</span></div>
+
+      <nav class="nav-links">
+        <a href="#projects" data-zh="个人项目" data-en="Projects">个人项目</a>
+        <a href="#timeline" data-zh="时间轴" data-en="Timeline">时间轴</a>
+        <a href="#updates" data-zh="作品集" data-en="Portfolio">作品集</a>
+        <a href="#contact" data-zh="联系我" data-en="Contact">联系我</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" type="button">中文 / EN</button>
+        <button id="themeToggle" type="button">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/avatar.jpg" alt="Morgan avatar" class="hero-avatar" />
+
+      <h1 id="heroTitle">
+        <span class="hero-hello">你好</span>，我是 <span class="hero-name">Morgan</span>
+      </h1>
+
+      <p class="hero-role" id="heroRole">AI行业从业者</p>
+
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary" data-zh="查看项目" data-en="View Projects">查看项目</a>
+        <a href="#contact" class="btn secondary" data-zh="联系我" data-en="Contact Me">联系我</a>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-title reveal">
+        <h2 data-zh="个人项目" data-en="Projects">个人项目</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="cards project-cards">
+        <div class="card project-card-link reveal reveal-delay-1" onclick="location.href='projects/plant-image-tool.html'">
+          <div class="card-cover">
+            <img src="images/projects/plant-tool-cover.png" alt="植物图片批量筛选工具" />
+          </div>
+          <h3 data-zh="植物图片批量筛选工具" data-en="Plant Image Batch Selector">植物图片批量筛选工具</h3>
+          <p
+            data-zh="面向 AI 数据采集场景，用于网页植物图片提取、筛选、编号和批量下载。"
+            data-en="Designed for AI data collection — extract, filter, label, and batch download plant images from the web."
+          >
+            面向 AI 数据采集场景，用于网页植物图片提取、筛选、编号和批量下载。
+          </p>
+          <a href="projects/plant-image-tool.html" class="card-detail-btn" data-zh="查看详情 →" data-en="View Details →">查看详情 →</a>
+        </div>
+
+        <div class="card reveal reveal-delay-2">
+          <div class="card-cover">PROJECT</div>
+          <h3 data-zh="即将更新" data-en="Coming Soon">即将更新</h3>
+          <p
+            data-zh="先把网站主体搭起来，后面再逐步补充详细项目内容。"
+            data-en="The main site structure comes first. Detailed project content will be added later."
+          >
+            先把网站主体搭起来，后面再逐步补充详细项目内容。
+          </p>
+        </div>
+
+        <div class="card reveal reveal-delay-3">
+          <div class="card-cover">PROJECT</div>
+          <h3 data-zh="持续完善中" data-en="Under Construction">持续完善中</h3>
+          <p
+            data-zh="后续会加入项目截图、技术栈、成果描述和跳转链接。"
+            data-en="Screenshots, tech stack, results, and links will be added here later."
+          >
+            后续会加入项目截图、技术栈、成果描述和跳转链接。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="section-title reveal">
+        <h2 data-zh="时间轴" data-en="Timeline">时间轴</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal reveal-delay-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2026</span>
+            <h3 data-zh="大学本科毕业" data-en="Bachelor's Degree Graduation">大学本科毕业</h3>
+            <p
+              data-zh="五月完成本科学业，顺利毕业。"
+              data-en="Graduated with a bachelor's degree in May."
+            >
+              五月完成本科学业，顺利毕业。
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2026</span>
+            <h3 data-zh="个人主页开始搭建" data-en="Started Building Personal Website">个人主页开始搭建</h3>
+            <p
+              data-zh="开始整理自己的表达、作品和方向，先把个人网站骨架搭建起来。"
+              data-en="Started organizing my self-expression, portfolio, and direction by building the first version of my personal website."
+            >
+              开始整理自己的表达、作品和方向，先把个人网站骨架搭建起来。
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year" data-zh="持续补充中" data-en="More Coming">持续补充中</span>
+            <h3 data-zh="后续经历待更新" data-en="More Experiences Later">后续经历待更新</h3>
+            <p
+              data-zh="后续会逐步补充学习经历、项目经历和求职进展。"
+              data-en="Learning experiences, project history, and job-seeking progress will be added here later."
+            >
+              后续会逐步补充学习经历、项目经历和求职进展。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="updates" class="section">
+      <div class="section-title reveal">
+        <h2 data-zh="作品集" data-en="Portfolio">作品集</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="portfolio-tabs reveal reveal-delay-1">
+        <button class="portfolio-tab active" data-tab="ai-coding" data-zh="🛠️ AI 编程" data-en="🛠️ AI Coding">🛠️ AI 编程</button>
+        <button class="portfolio-tab" data-tab="aigc" data-zh="🎨 AIGC 作品" data-en="🎨 AIGC Works">🎨 AIGC 作品</button>
+        <button class="portfolio-tab" data-tab="insights" data-zh="📝 行业观察" data-en="📝 Insights">📝 行业观察</button>
+      </div>
+
+      <div class="portfolio-panels">
+        <div class="portfolio-panel active" data-panel="ai-coding">
+          <div class="cards">
+            <div class="card portfolio-card project-card-link reveal reveal-delay-1" onclick="location.href='projects/plane-war.html'">
+              <div class="card-cover plane-war-cover">
+                <img src="images/projects/plane-war-cover.png" alt="雷霆战机网页游戏" />
+              </div>
+              <h3 data-zh="AI Coding：雷霆战机" data-en="AI Coding: Thunder Fighter">AI Coding：雷霆战机</h3>
+              <p data-zh="用 AI 辅助完成的 HTML 网页小游戏，展示需求拆解、代码生成与调试优化流程。" data-en="An AI-assisted HTML web game demonstrating requirement breakdown, code generation and debugging.">用 AI 辅助完成的 HTML 网页小游戏，展示需求拆解、代码生成与调试优化流程。</p>
+            </div>
+            <div class="card portfolio-card project-card-link reveal reveal-delay-2">
+              <div class="card-cover">PORTFOLIO</div>
+              <h3 data-zh="Python 效率工具" data-en="Python Utility Tools">Python 效率工具</h3>
+              <p data-zh="用 AI 辅助编写的效率脚本，覆盖文件处理、数据清洗和网页解析等场景。" data-en="AI-assisted utility scripts covering file processing, data cleaning and web parsing.">用 AI 辅助编写的效率脚本，覆盖文件处理、数据清洗和网页解析等场景。</p>
+            </div>
+            <div class="card portfolio-card project-card-link reveal reveal-delay-3">
+              <div class="card-cover">PORTFOLIO</div>
+              <h3 data-zh="自动化脚本合集" data-en="Automation Scripts">自动化脚本合集</h3>
+              <p data-zh="整理常用自动化脚本，用于数据处理、文件整理和重复任务优化。" data-en="Common automation scripts for data processing, file organization and repetitive task optimization.">整理常用自动化脚本，用于数据处理、文件整理和重复任务优化。</p>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="portfolio-panel" data-panel="aigc">
+          <div class="cards">
+            <div class="card portfolio-card project-card-link reveal reveal-delay-1">
+              <div class="card-cover">
+                <img src="images/projects/aigc-artworks-cover.svg" alt="AI 绘画作品" />
+              </div>
+              <h3 data-zh="AI 绘画作品" data-en="AI Artworks">AI 绘画作品</h3>
+              <p data-zh="使用 Midjourney / Stable Diffusion 生成的精选图像作品。" data-en="Selected images generated with Midjourney and Stable Diffusion.">使用 Midjourney / Stable Diffusion 生成的精选图像作品。</p>
+            </div>
+            <div class="card portfolio-card project-card-link reveal reveal-delay-2">
+              <div class="card-cover">
+                <img src="images/projects/aigc-video-cover.svg" alt="AI 视频实验" />
+              </div>
+              <h3 data-zh="AI 视频实验" data-en="AI Video Experiments">AI 视频实验</h3>
+              <p data-zh="探索 AI 视频生成技术，记录不同模型和参数的效果对比。" data-en="Exploring AI video generation, comparing results across different models and parameters.">探索 AI 视频生成技术，记录不同模型和参数的效果对比。</p>
+            </div>
+            <div class="card portfolio-card project-card-link reveal reveal-delay-3">
+              <div class="card-cover">
+                <img src="images/projects/aigc-creative-cover.svg" alt="创意生成合集" />
+              </div>
+              <h3 data-zh="创意生成合集" data-en="Creative Collection">创意生成合集</h3>
+              <p data-zh="AI 辅助的创意设计、海报、Logo 等视觉内容产出。" data-en="AI-assisted creative design, posters, logos and visual content.">AI 辅助的创意设计、海报、Logo 等视觉内容产出。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-panel" data-panel="insights">
+          <div class="cards">
+            <div class="card portfolio-card project-card-link reveal reveal-delay-1">
+              <div class="card-cover">
+                <img src="images/projects/insights-reviews-cover.svg" alt="AI 产品测评" />
+              </div>
+              <h3 data-zh="AI 产品测评" data-en="AI Product Reviews">AI 产品测评</h3>
+              <p data-zh="对主流 AI 工具和模型的上手体验、功能对比和使用心得。" data-en="Hands-on reviews, feature comparisons, and usage notes on popular AI tools and models.">对主流 AI 工具和模型的上手体验、功能对比和使用心得。</p>
+            </div>
+            <div class="card portfolio-card project-card-link reveal reveal-delay-2">
+              <div class="card-cover">
+                <img src="images/projects/insights-updates-cover.svg" alt="行业动态追踪" />
+              </div>
+              <h3 data-zh="行业动态追踪" data-en="Industry Updates">行业动态追踪</h3>
+              <p data-zh="整理 AI 领域重要新闻、论文发布和产品迭代动态。" data-en="Tracking key AI news, paper releases, and product updates.">整理 AI 领域重要新闻、论文发布和产品迭代动态。</p>
+            </div>
+            <div class="card portfolio-card project-card-link reveal reveal-delay-3">
+              <div class="card-cover">
+                <img src="images/projects/insights-notes-cover.svg" alt="学习笔记精选" />
+              </div>
+              <h3 data-zh="学习笔记精选" data-en="Study Notes">学习笔记精选</h3>
+              <p data-zh="AI 相关知识的学习记录、论文精读和技术实践总结。" data-en="Learning records, paper deep-dives, and technical practice summaries.">AI 相关知识的学习记录、论文精读和技术实践总结。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section-title reveal">
+        <h2 data-zh="联系我" data-en="Contact">联系我</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="contact-box reveal reveal-delay-1">
+        <p>
+          <strong data-zh="邮箱：" data-en="Email:">邮箱：</strong>
+          <a href="https://mail.qq.com/" target="_blank" rel="noopener noreferrer">dingmengke666@qq.com</a>
+        </p>
+
+        <p>
+          <strong data-zh="抖音：" data-en="Douyin:">抖音：</strong>
+          <a href="https://www.douyin.com/user/self?from_tab_name=main" target="_blank" rel="noopener noreferrer">ai产品小丁</a>
+        </p>
+
+        <p>
+          <strong data-zh="小红书：" data-en="RED:">小红书：</strong>
+          <a href="https://www.xiaohongshu.com/user/profile/631fa9ed0000000023026768" target="_blank" rel="noopener noreferrer">AI小丁</a>
+        </p>
+      </div>
+    </section>
+
+    <div class="motto">不要做AI时代的被动旁观者，也不要做技术的盲目信徒。<br>做那个能把杠杆用明白的人</div>
+
+  </main>
+
+  <footer class="footer">© 2026 Morgan</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

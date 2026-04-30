@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#0c1a35"/>
+      <stop offset="50%" stop-color="#080f22"/>
+      <stop offset="100%" stop-color="#04070d"/>
+    </radialGradient>
+    <linearGradient id="gCyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#0891b2"/></linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="gAmber" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient>
+    <linearGradient id="gPlayBtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#4f46e5"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="15" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowHeavy"><feGaussianBlur stdDeviation="54" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="2400" height="1320" fill="url(#bg)"/>
+  <!-- 环境光 -->
+  <ellipse cx="1200" cy="600" rx="840" ry="540" fill="#4f46e5" opacity="0.04" filter="url(#glowHeavy)"/>
+  <ellipse cx="1200" cy="600" rx="480" ry="300" fill="#818cf8" opacity="0.05" filter="url(#glowHeavy)"/>
+  <!-- 扫描线 -->
+  <g opacity="0.03">
+    <pattern id="scan" x="0" y="0" width="2400" height="12" patternUnits="userSpaceOnUse">
+      <rect width="2400" height="4.5" fill="#fff"/>
+    </pattern>
+    <rect width="2400" height="1320" fill="url(#scan)"/>
+  </g>
+  <!-- 左胶片轮 -->
+  <g transform="translate(450,480)" filter="url(#glow)">
+    <circle cx="0" cy="0" r="204" fill="none" stroke="rgba(129,140,248,0.15)" stroke-width="4.5"/>
+    <circle cx="0" cy="0" r="150" fill="none" stroke="rgba(129,140,248,0.25)" stroke-width="6"/>
+    <circle cx="0" cy="0" r="66" fill="rgba(129,140,248,0.12)"/>
+    <circle cx="0" cy="0" r="24" fill="rgba(129,140,248,0.3)"/>
+    <circle cx="0" cy="102" r="21" fill="none" stroke="rgba(129,140,248,0.3)" stroke-width="3.6"/>
+    <circle cx="102" cy="0" r="21" fill="none" stroke="rgba(129,140,248,0.3)" stroke-width="3.6"/>
+    <circle cx="0" cy="-102" r="21" fill="none" stroke="rgba(129,140,248,0.3)" stroke-width="3.6"/>
+    <circle cx="-102" cy="0" r="21" fill="none" stroke="rgba(129,140,248,0.3)" stroke-width="3.6"/>
+    <circle cx="72" cy="72" r="21" fill="none" stroke="rgba(129,140,248,0.2)" stroke-width="3"/>
+    <circle cx="-72" cy="72" r="21" fill="none" stroke="rgba(129,140,248,0.2)" stroke-width="3"/>
+    <circle cx="72" cy="-72" r="21" fill="none" stroke="rgba(129,140,248,0.2)" stroke-width="3"/>
+    <circle cx="-72" cy="-72" r="21" fill="none" stroke="rgba(129,140,248,0.2)" stroke-width="3"/>
+  </g>
+  <!-- 右胶片轮 -->
+  <g transform="translate(1950,480)" filter="url(#glow)">
+    <circle cx="0" cy="0" r="204" fill="none" stroke="rgba(129,140,248,0.15)" stroke-width="4.5"/>
+    <circle cx="0" cy="0" r="150" fill="none" stroke="rgba(129,140,248,0.25)" stroke-width="6"/>
+    <circle cx="0" cy="0" r="66" fill="rgba(129,140,248,0.12)"/>
+    <circle cx="0" cy="0" r="24" fill="rgba(129,140,248,0.3)"/>
+    <circle cx="0" cy="102" r="21" fill="none" stroke="rgba(129,140,248,0.3)" stroke-width="3.6"/>
+    <circle cx="102" cy="0" r="21" fill="none" stroke="rgba(129,140,248,0.3)" stroke-width="3.6"/>
+    <circle cx="0" cy="-102" r="21" fill="none" stroke="rgba(129,140,248,0.3)" stroke-width="3.6"/>
+    <circle cx="-102" cy="0" r="21" fill="none" stroke="rgba(129,140,248,0.3)" stroke-width="3.6"/>
+    <circle cx="72" cy="72" r="21" fill="none" stroke="rgba(129,140,248,0.2)" stroke-width="3"/>
+    <circle cx="-72" cy="72" r="21" fill="none" stroke="rgba(129,140,248,0.2)" stroke-width="3"/>
+    <circle cx="72" cy="-72" r="21" fill="none" stroke="rgba(129,140,248,0.2)" stroke-width="3"/>
+    <circle cx="-72" cy="-72" r="21" fill="none" stroke="rgba(129,140,248,0.2)" stroke-width="3"/>
+  </g>
+  <!-- 胶片条 -->
+  <rect x="645" y="321" width="1110" height="15" fill="rgba(129,140,248,0.12)" rx="6"/>
+  <rect x="645" y="621" width="1110" height="15" fill="rgba(129,140,248,0.12)" rx="6"/>
+  <!-- 中央播放按钮 -->
+  <g transform="translate(1200,474)" filter="url(#glow)">
+    <circle cx="0" cy="0" r="162" fill="url(#gPlayBtn)" opacity="0.12"/>
+    <circle cx="0" cy="0" r="162" fill="none" stroke="rgba(129,140,248,0.5)" stroke-width="7.5"/>
+    <circle cx="0" cy="0" r="132" fill="none" stroke="rgba(129,140,248,0.25)" stroke-width="3"/>
+    <polygon points="-48,-66 -48,66 66,0" fill="rgba(129,140,248,0.9)"/>
+  </g>
+  <!-- 时间线缩略图 -->
+  <g transform="translate(600,900)">
+    <rect x="0" y="0" width="210" height="132" rx="21" fill="rgba(129,140,248,0.06)" stroke="rgba(129,140,248,0.15)" stroke-width="3"/>
+    <polygon points="84,42 84,90 114,66" fill="rgba(129,140,248,0.3)"/>
+    <rect x="246" y="0" width="210" height="132" rx="21" fill="rgba(129,140,248,0.08)" stroke="rgba(129,140,248,0.2)" stroke-width="3"/>
+    <polygon points="330,42 330,90 360,66" fill="rgba(129,140,248,0.4)"/>
+    <rect x="492" y="0" width="210" height="132" rx="21" fill="rgba(129,140,248,0.06)" stroke="rgba(129,140,248,0.15)" stroke-width="3"/>
+    <polygon points="576,42 576,90 606,66" fill="rgba(129,140,248,0.3)"/>
+    <rect x="738" y="0" width="210" height="132" rx="21" fill="rgba(129,140,248,0.04)" stroke="rgba(129,140,248,0.1)" stroke-width="3"/>
+    <polygon points="822,42 822,90 852,66" fill="rgba(129,140,248,0.2)"/>
+    <rect x="984" y="0" width="210" height="132" rx="21" fill="rgba(129,140,248,0.06)" stroke="rgba(129,140,248,0.15)" stroke-width="3"/>
+    <polygon points="1068,42 1068,90 1098,66" fill="rgba(129,140,248,0.3)"/>
+  </g>
+  <!-- 音频波形 -->
+  <g transform="translate(360,840)" opacity="0.3">
+    <rect x="0" y="-45" width="12" height="90" rx="6" fill="url(#gCyan)"/>
+    <rect x="24" y="-75" width="12" height="150" rx="6" fill="url(#gCyan)"/>
+    <rect x="48" y="-24" width="12" height="48" rx="6" fill="url(#gCyan)"/>
+    <rect x="72" y="-90" width="12" height="180" rx="6" fill="url(#gCyan)"/>
+    <rect x="96" y="-36" width="12" height="72" rx="6" fill="url(#gCyan)"/>
+    <rect x="120" y="-66" width="12" height="132" rx="6" fill="url(#gCyan)"/>
+    <rect x="144" y="-15" width="12" height="30" rx="6" fill="url(#gCyan)"/>
+    <rect x="168" y="-84" width="12" height="168" rx="6" fill="url(#gCyan)"/>
+    <rect x="192" y="-54" width="12" height="108" rx="6" fill="url(#gCyan)"/>
+    <rect x="216" y="-24" width="12" height="48" rx="6" fill="url(#gCyan)"/>
+    <rect x="240" y="-72" width="12" height="144" rx="6" fill="url(#gCyan)"/>
+    <rect x="264" y="-42" width="12" height="84" rx="6" fill="url(#gCyan)"/>
+    <rect x="288" y="-78" width="12" height="156" rx="6" fill="url(#gCyan)"/>
+  </g>
+  <!-- 粒子星光 -->
+  <g opacity="0.55">
+    <circle cx="840" cy="390" r="4.5" fill="#22d3ee" filter="url(#glow)"/>
+    <circle cx="1590" cy="420" r="4.5" fill="#818cf8" filter="url(#glow)"/>
+    <circle cx="1200" cy="270" r="6" fill="#22d3ee" filter="url(#glow)"/>
+    <circle cx="1200" cy="720" r="6" fill="#818cf8" filter="url(#glow)"/>
+  </g>
+  <!-- 标签 -->
+  <text x="1200" y="1224" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="45" font-weight="700" fill="url(#gCyan)" opacity="0.55" letter-spacing="24">AI VIDEO LAB</text>
+  <line x1="1020" y1="1248" x2="1380" y2="1248" stroke="url(#gCyan)" stroke-width="1.5" opacity="0.2"/>
+</svg>

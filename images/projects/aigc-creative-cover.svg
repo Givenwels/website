@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#1a1040"/>
+      <stop offset="45%" stop-color="#0d0a24"/>
+      <stop offset="100%" stop-color="#05040d"/>
+    </radialGradient>
+    <linearGradient id="gPurple" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c084fc"/><stop offset="100%" stop-color="#a855f7"/></linearGradient>
+    <linearGradient id="gAmber" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient>
+    <linearGradient id="gPink" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f472b6"/><stop offset="100%" stop-color="#ec4899"/></linearGradient>
+    <linearGradient id="gCyan" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="gSunset" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c084fc"/><stop offset="40%" stop-color="#f472b6"/><stop offset="100%" stop-color="#fbbf24"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="15" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowHeavy"><feGaussianBlur stdDeviation="54" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="2400" height="1320" fill="url(#bg)"/>
+  <!-- 环境光 -->
+  <circle cx="750" cy="540" r="450" fill="#c084fc" opacity="0.05" filter="url(#glowHeavy)"/>
+  <circle cx="1650" cy="600" r="420" fill="#f472b6" opacity="0.05" filter="url(#glowHeavy)"/>
+  <circle cx="1200" cy="840" r="300" fill="#fbbf24" opacity="0.03" filter="url(#glowHeavy)"/>
+  <!-- 点阵 -->
+  <g opacity="0.05">
+    <pattern id="dots" x="0" y="0" width="108" height="108" patternUnits="userSpaceOnUse">
+      <circle cx="54" cy="54" r="3" fill="#fff"/>
+    </pattern>
+    <rect width="2400" height="1320" fill="url(#dots)"/>
+  </g>
+  <!-- 六边形环 -->
+  <g transform="translate(1200,525)" filter="url(#glow)">
+    <polygon points="0,-270 234,-135 234,135 0,270 -234,135 -234,-135" fill="none" stroke="rgba(192,132,252,0.15)" stroke-width="4.5"/>
+    <polygon points="0,-210 183,-105 183,105 0,210 -183,105 -183,-105" fill="none" stroke="rgba(192,132,252,0.25)" stroke-width="4.5"/>
+    <polygon points="0,-150 129,-75 129,75 0,150 -129,75 -129,-75" fill="none" stroke="rgba(244,114,182,0.2)" stroke-width="3"/>
+  </g>
+  <!-- 灯泡中心 -->
+  <g transform="translate(1200,525)" filter="url(#glow)">
+    <circle cx="0" cy="-42" r="84" fill="rgba(251,191,36,0.08)" stroke="url(#gAmber)" stroke-width="6" opacity="0.7"/>
+    <circle cx="0" cy="-42" r="60" fill="none" stroke="url(#gAmber)" stroke-width="2.4" opacity="0.3"/>
+    <circle cx="0" cy="-42" r="30" fill="url(#gAmber)" opacity="0.2"/>
+    <circle cx="0" cy="-42" r="15" fill="url(#gAmber)" opacity="0.4"/>
+    <path d="M-24,30 L-18,72 L18,72 L24,30 Z" fill="none" stroke="url(#gAmber)" stroke-width="5.4" opacity="0.6"/>
+    <line x1="-30" y1="72" x2="30" y2="72" stroke="url(#gAmber)" stroke-width="6" opacity="0.5"/>
+    <line x1="0" y1="-144" x2="0" y2="-168" stroke="#fbbf24" stroke-width="4.5" opacity="0.35"/>
+    <line x1="72" y1="-114" x2="90" y2="-132" stroke="#fbbf24" stroke-width="4.5" opacity="0.3"/>
+    <line x1="-72" y1="-114" x2="-90" y2="-132" stroke="#fbbf24" stroke-width="4.5" opacity="0.3"/>
+    <line x1="102" y1="-54" x2="126" y2="-54" stroke="#fbbf24" stroke-width="4.5" opacity="0.2"/>
+    <line x1="-102" y1="-54" x2="-126" y2="-54" stroke="#fbbf24" stroke-width="4.5" opacity="0.2"/>
+    <line x1="84" y1="6" x2="102" y2="24" stroke="#fbbf24" stroke-width="4.5" opacity="0.2"/>
+    <line x1="-84" y1="6" x2="-102" y2="24" stroke="#fbbf24" stroke-width="4.5" opacity="0.2"/>
+  </g>
+  <!-- 漂浮几何 -->
+  <g filter="url(#glow)">
+    <g transform="translate(540,360)">
+      <rect x="-66" y="-66" width="132" height="132" rx="18" fill="none" stroke="url(#gPurple)" stroke-width="5.4" opacity="0.5" transform="rotate(45)"/>
+      <rect x="-36" y="-36" width="72" height="72" rx="12" fill="url(#gPurple)" opacity="0.1" transform="rotate(45)"/>
+    </g>
+    <g transform="translate(1860,390)">
+      <polygon points="0,-84 72,60 -72,60" fill="none" stroke="url(#gPink)" stroke-width="5.4" opacity="0.5"/>
+      <polygon points="0,-48 42,36 -42,36" fill="url(#gPink)" opacity="0.08"/>
+    </g>
+    <circle cx="660" cy="1020" r="54" fill="none" stroke="url(#gCyan)" stroke-width="5.4" opacity="0.4"/>
+    <rect x="1710" y="900" width="120" height="120" rx="24" fill="none" stroke="url(#gPurple)" stroke-width="5.4" opacity="0.4"/>
+  </g>
+  <!-- 弧线装饰 -->
+  <g stroke="url(#gSunset)" stroke-width="3" opacity="0.06" fill="none">
+    <path d="M600,180 Q1200,0 1800,180"/>
+    <path d="M750,300 Q1200,150 1650,300"/>
+  </g>
+  <!-- 星光 -->
+  <g filter="url(#glow)">
+    <polygon points="900,240 906,264 930,270 906,276 900,300 894,276 870,270 894,264" fill="#fbbf24" opacity="0.5"/>
+    <polygon points="1560,300 1566,324 1590,330 1566,336 1560,360 1554,336 1530,330 1554,324" fill="#c084fc" opacity="0.4"/>
+    <polygon points="1950,900 1953,915 1968,918 1953,921 1950,936 1947,921 1932,918 1947,915" fill="#f472b6" opacity="0.4"/>
+  </g>
+  <!-- 标签 -->
+  <text x="1200" y="1230" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="45" font-weight="700" fill="url(#gSunset)" opacity="0.55" letter-spacing="24">CREATIVE LAB</text>
+  <line x1="1005" y1="1254" x2="1395" y2="1254" stroke="url(#gSunset)" stroke-width="1.5" opacity="0.2"/>
+</svg>

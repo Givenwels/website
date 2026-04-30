@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#0c1729"/>
+      <stop offset="45%" stop-color="#080e1e"/>
+      <stop offset="100%" stop-color="#04060d"/>
+    </radialGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="gCyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="gAmber" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient>
+    <linearGradient id="gPurple" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c084fc"/><stop offset="100%" stop-color="#a855f7"/></linearGradient>
+    <linearGradient id="gGreen" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#10b981"/></linearGradient>
+    <linearGradient id="gSunset" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#818cf8"/><stop offset="50%" stop-color="#c084fc"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="15" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowSoft"><feGaussianBlur stdDeviation="30" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowHeavy"><feGaussianBlur stdDeviation="60" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="2400" height="1320" fill="url(#bg)"/>
+  <!-- 环境光 -->
+  <circle cx="900" cy="510" r="480" fill="#4f46e5" opacity="0.04" filter="url(#glowHeavy)"/>
+  <circle cx="1500" cy="540" r="420" fill="#06b6d4" opacity="0.03" filter="url(#glowHeavy)"/>
+  <circle cx="1200" cy="900" r="300" fill="#c084fc" opacity="0.03" filter="url(#glowHeavy)"/>
+  <!-- 笔记本横线 -->
+  <g opacity="0.035">
+    <line x1="0" y1="165" x2="2400" y2="165" stroke="#fff" stroke-width="1.8"/>
+    <line x1="0" y1="300" x2="2400" y2="300" stroke="#fff" stroke-width="1.8"/>
+    <line x1="0" y1="435" x2="2400" y2="435" stroke="#fff" stroke-width="1.8"/>
+    <line x1="0" y1="570" x2="2400" y2="570" stroke="#fff" stroke-width="1.8"/>
+    <line x1="0" y1="705" x2="2400" y2="705" stroke="#fff" stroke-width="1.8"/>
+    <line x1="0" y1="840" x2="2400" y2="840" stroke="#fff" stroke-width="1.8"/>
+    <line x1="0" y1="975" x2="2400" y2="975" stroke="#fff" stroke-width="1.8"/>
+    <line x1="0" y1="1110" x2="2400" y2="1110" stroke="#fff" stroke-width="1.8"/>
+  </g>
+  <!-- 红边距 -->
+  <line x1="390" y1="120" x2="390" y2="1200" stroke="#f472b6" stroke-width="3.6" opacity="0.08"/>
+  <!-- 左页 -->
+  <g transform="translate(660,300)" filter="url(#glow)">
+    <rect x="0" y="0" width="480" height="630" rx="15" fill="url(#gBlue)" opacity="0.06"/>
+    <rect x="0" y="0" width="480" height="630" rx="15" fill="none" stroke="url(#gBlue)" stroke-width="5.4" opacity="0.4"/>
+    <path d="M240,630 L240,585 Q300,600 360,585 L360,630 Z" fill="rgba(255,255,255,0.02)"/>
+    <rect x="60" y="84" width="330" height="21" rx="10.5" fill="#818cf8" opacity="0.25"/>
+    <rect x="60" y="150" width="360" height="15" rx="7.5" fill="#818cf8" opacity="0.18"/>
+    <rect x="60" y="204" width="285" height="15" rx="7.5" fill="#818cf8" opacity="0.15"/>
+    <rect x="60" y="258" width="345" height="15" rx="7.5" fill="#818cf8" opacity="0.15"/>
+    <rect x="60" y="312" width="210" height="15" rx="7.5" fill="#818cf8" opacity="0.12"/>
+    <rect x="60" y="366" width="315" height="15" rx="7.5" fill="#818cf8" opacity="0.12"/>
+    <rect x="60" y="420" width="255" height="15" rx="7.5" fill="#818cf8" opacity="0.1"/>
+    <rect x="60" y="474" width="330" height="15" rx="7.5" fill="#818cf8" opacity="0.1"/>
+    <rect x="60" y="528" width="180" height="15" rx="7.5" fill="#818cf8" opacity="0.08"/>
+    <rect x="300" y="480" width="120" height="18" rx="9" fill="url(#gAmber)" opacity="0.15"/>
+  </g>
+  <!-- 右页 -->
+  <g transform="translate(1155,300)" filter="url(#glow)">
+    <rect x="0" y="0" width="480" height="630" rx="15" fill="url(#gBlue)" opacity="0.04"/>
+    <rect x="0" y="0" width="480" height="630" rx="15" fill="none" stroke="url(#gBlue)" stroke-width="5.4" opacity="0.3"/>
+    <rect x="45" y="84" width="345" height="21" rx="10.5" fill="#818cf8" opacity="0.2"/>
+    <rect x="45" y="150" width="255" height="15" rx="7.5" fill="#818cf8" opacity="0.15"/>
+    <rect x="45" y="204" width="300" height="15" rx="7.5" fill="#818cf8" opacity="0.15"/>
+    <rect x="45" y="258" width="360" height="15" rx="7.5" fill="#818cf8" opacity="0.12"/>
+    <rect x="45" y="312" width="195" height="15" rx="7.5" fill="#818cf8" opacity="0.1"/>
+    <rect x="45" y="366" width="285" height="15" rx="7.5" fill="#818cf8" opacity="0.1"/>
+    <rect x="45" y="420" width="225" height="15" rx="7.5" fill="#818cf8" opacity="0.08"/>
+    <text x="240" y="534" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="url(#gPurple)" opacity="0.25" font-style="italic">f(x) = AI</text>
+  </g>
+  <!-- 书签 -->
+  <g transform="translate(1119,285)" filter="url(#glow)">
+    <polygon points="0,0 42,0 42,144 21,111 0,144" fill="url(#gAmber)" opacity="0.45"/>
+  </g>
+  <!-- 书脊 -->
+  <rect x="1140" y="300" width="15" height="630" rx="6" fill="#4f46e5" opacity="0.12"/>
+  <!-- 神经网络 -->
+  <g opacity="0.3" filter="url(#glow)">
+    <circle cx="240" cy="360" r="15" fill="url(#gCyan)"/>
+    <circle cx="345" cy="435" r="12" fill="url(#gGreen)"/>
+    <circle cx="210" cy="495" r="12" fill="url(#gCyan)"/>
+    <circle cx="300" cy="570" r="13.5" fill="url(#gGreen)"/>
+    <line x1="240" y1="360" x2="345" y2="435" stroke="url(#gCyan)" stroke-width="3"/>
+    <line x1="240" y1="360" x2="210" y2="495" stroke="url(#gCyan)" stroke-width="3"/>
+    <line x1="345" y1="435" x2="300" y2="570" stroke="url(#gCyan)" stroke-width="3"/>
+    <line x1="210" y1="495" x2="300" y2="570" stroke="url(#gCyan)" stroke-width="3"/>
+  </g>
+  <g opacity="0.25" filter="url(#glow)">
+    <circle cx="1860" cy="390" r="15" fill="url(#gPurple)"/>
+    <circle cx="1980" cy="465" r="12" fill="url(#gBlue)"/>
+    <circle cx="1905" cy="555" r="13.5" fill="url(#gPurple)"/>
+    <circle cx="1800" cy="510" r="10.5" fill="url(#gBlue)"/>
+    <line x1="1860" y1="390" x2="1980" y2="465" stroke="url(#gPurple)" stroke-width="3"/>
+    <line x1="1860" y1="390" x2="1905" y2="555" stroke="url(#gPurple)" stroke-width="3"/>
+    <line x1="1980" y1="465" x2="1905" y2="555" stroke="url(#gPurple)" stroke-width="3"/>
+    <line x1="1980" y1="465" x2="1800" y2="510" stroke="url(#gPurple)" stroke-width="3"/>
+    <line x1="1800" y1="510" x2="1905" y2="555" stroke="url(#gPurple)" stroke-width="3"/>
+  </g>
+  <!-- 铅笔 -->
+  <g transform="translate(1920,840) rotate(25)" opacity="0.3" filter="url(#glow)">
+    <rect x="0" y="0" width="30" height="270" rx="9" fill="url(#gGreen)"/>
+    <polygon points="15,270 33,345 -3,345" fill="#fbbf24"/>
+  </g>
+  <!-- 荧光笔 -->
+  <g opacity="0.12">
+    <rect x="540" y="1200" width="240" height="18" rx="9" fill="url(#gAmber)"/>
+  </g>
+  <!-- 星光 -->
+  <g opacity="0.5">
+    <circle cx="450" cy="255" r="4.5" fill="#22d3ee" filter="url(#glow)"/>
+    <circle cx="1740" cy="270" r="4.5" fill="#c084fc" filter="url(#glow)"/>
+    <circle cx="1680" cy="645" r="4.5" fill="#34d399" filter="url(#glow)"/>
+    <circle cx="690" cy="1050" r="4.5" fill="#818cf8" filter="url(#glow)"/>
+  </g>
+  <!-- 标签 -->
+  <text x="1200" y="1224" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="45" font-weight="700" fill="url(#gSunset)" opacity="0.55" letter-spacing="24">STUDY NOTES</text>
+  <line x1="1014" y1="1248" x2="1386" y2="1248" stroke="url(#gSunset)" stroke-width="1.5" opacity="0.2"/>
+</svg>

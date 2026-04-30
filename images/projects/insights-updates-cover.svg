@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#0c1525"/>
+      <stop offset="45%" stop-color="#080e1c"/>
+      <stop offset="100%" stop-color="#04060d"/>
+    </radialGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="gCyan" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#10b981"/></linearGradient>
+    <linearGradient id="gAmber" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient>
+    <linearGradient id="gSunset" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#818cf8"/><stop offset="50%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#34d399"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="15" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowSoft"><feGaussianBlur stdDeviation="30" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowHeavy"><feGaussianBlur stdDeviation="66" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="2400" height="1320" fill="url(#bg)"/>
+  <!-- 环境光 -->
+  <circle cx="1200" cy="570" r="600" fill="#4f46e5" opacity="0.04" filter="url(#glowHeavy)"/>
+  <circle cx="750" cy="450" r="360" fill="#06b6d4" opacity="0.03" filter="url(#glowHeavy)"/>
+  <circle cx="1650" cy="750" r="420" fill="#34d399" opacity="0.03" filter="url(#glowHeavy)"/>
+  <!-- 网格 -->
+  <g opacity="0.04">
+    <pattern id="grid" x="0" y="0" width="150" height="150" patternUnits="userSpaceOnUse">
+      <line x1="150" y1="0" x2="150" y2="150" stroke="#fff" stroke-width="0.9"/>
+      <line x1="0" y1="150" x2="150" y2="150" stroke="#fff" stroke-width="0.9"/>
+    </pattern>
+    <rect width="2400" height="1320" fill="url(#grid)"/>
+  </g>
+  <!-- 图表区域 -->
+  <rect x="180" y="180" width="1740" height="720" rx="42" fill="rgba(79,70,229,0.02)" stroke="rgba(79,70,229,0.08)" stroke-width="3"/>
+  <!-- 水平参考线 -->
+  <g opacity="0.06">
+    <line x1="255" y1="330" x2="1845" y2="330" stroke="#22d3ee" stroke-width="2.4"/>
+    <line x1="255" y1="480" x2="1845" y2="480" stroke="#22d3ee" stroke-width="2.4"/>
+    <line x1="255" y1="630" x2="1845" y2="630" stroke="#22d3ee" stroke-width="2.4"/>
+    <line x1="255" y1="780" x2="1845" y2="780" stroke="#22d3ee" stroke-width="2.4"/>
+  </g>
+  <!-- 面积填充 -->
+  <path d="M300,750 L510,630 L720,675 L930,525 L1140,480 L1350,420 L1560,390 L1770,285 L1770,840 L300,840 Z" fill="url(#gBlue)" opacity="0.08"/>
+  <!-- 主趋势线 -->
+  <g filter="url(#glow)">
+    <path d="M300,750 L510,630 L720,675 L930,525 L1140,480 L1350,420 L1560,390 L1770,285" fill="none" stroke="url(#gBlue)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- 数据点 -->
+  <g filter="url(#glowSoft)">
+    <circle cx="300" cy="750" r="18" fill="#4f46e5"/>
+    <circle cx="510" cy="630" r="15" fill="#4f46e5"/>
+    <circle cx="720" cy="675" r="15" fill="#4f46e5"/>
+    <circle cx="930" cy="525" r="15" fill="#4f46e5"/>
+    <circle cx="1140" cy="480" r="15" fill="#4f46e5"/>
+    <circle cx="1350" cy="420" r="15" fill="#4f46e5"/>
+    <circle cx="1560" cy="390" r="15" fill="#4f46e5"/>
+    <circle cx="1770" cy="285" r="21" fill="url(#gCyan)"/>
+  </g>
+  <!-- 虚线副线 -->
+  <path d="M300,780 L510,690 L720,720 L930,600 L1140,570 L1350,555 L1560,510 L1770,420" fill="none" stroke="#a78bfa" stroke-width="5.4" stroke-dasharray="24,15" opacity="0.35"/>
+  <!-- 上升箭头 -->
+  <g transform="translate(1710,180)" filter="url(#glow)">
+    <polygon points="30,90 30,0 90,0" fill="none" stroke="#34d399" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+    <polygon points="54,30 90,0 69,24" fill="none" stroke="#34d399" stroke-width="7.5" opacity="0.7"/>
+  </g>
+  <!-- 轴标签 -->
+  <g opacity="0.22" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="33">
+    <text x="195" y="342" text-anchor="end" fill="#22d3ee">75</text>
+    <text x="195" y="492" text-anchor="end" fill="#22d3ee">50</text>
+    <text x="195" y="642" text-anchor="end" fill="#22d3ee">25</text>
+    <text x="195" y="792" text-anchor="end" fill="#22d3ee">0</text>
+    <text x="300" y="894" text-anchor="middle" fill="#22d3ee">Q1</text>
+    <text x="720" y="894" text-anchor="middle" fill="#22d3ee">Q2</text>
+    <text x="1140" y="894" text-anchor="middle" fill="#22d3ee">Q3</text>
+    <text x="1560" y="894" text-anchor="middle" fill="#22d3ee">Q4</text>
+  </g>
+  <!-- 新闻卡片 -->
+  <g transform="translate(1920,195)">
+    <rect x="0" y="0" width="315" height="195" rx="24" fill="rgba(129,140,248,0.04)" stroke="rgba(129,140,248,0.12)" stroke-width="3"/>
+    <rect x="36" y="42" width="240" height="15" rx="7.5" fill="#818cf8" opacity="0.3"/>
+    <rect x="36" y="78" width="180" height="10.5" rx="4.5" fill="#818cf8" opacity="0.2"/>
+    <rect x="36" y="108" width="150" height="10.5" rx="4.5" fill="#818cf8" opacity="0.15"/>
+  </g>
+  <g transform="translate(1920,435)">
+    <rect x="0" y="0" width="315" height="195" rx="24" fill="rgba(34,211,238,0.04)" stroke="rgba(34,211,238,0.12)" stroke-width="3"/>
+    <rect x="36" y="42" width="240" height="15" rx="7.5" fill="#22d3ee" opacity="0.3"/>
+    <rect x="36" y="78" width="210" height="10.5" rx="4.5" fill="#22d3ee" opacity="0.2"/>
+    <rect x="36" y="108" width="135" height="10.5" rx="4.5" fill="#22d3ee" opacity="0.15"/>
+  </g>
+  <g transform="translate(1920,675)">
+    <rect x="0" y="0" width="315" height="195" rx="24" fill="rgba(52,211,153,0.04)" stroke="rgba(52,211,153,0.12)" stroke-width="3"/>
+    <rect x="36" y="42" width="240" height="15" rx="7.5" fill="#34d399" opacity="0.3"/>
+    <rect x="36" y="78" width="165" height="10.5" rx="4.5" fill="#34d399" opacity="0.2"/>
+    <rect x="36" y="108" width="195" height="10.5" rx="4.5" fill="#34d399" opacity="0.15"/>
+  </g>
+  <!-- 雷达圆环 -->
+  <g transform="translate(420,225)">
+    <circle cx="0" cy="0" r="90" fill="none" stroke="rgba(34,211,238,0.2)" stroke-width="3.6"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="rgba(34,211,238,0.15)" stroke-width="2.4"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="rgba(34,211,238,0.1)" stroke-width="2.4"/>
+    <line x1="0" y1="0" x2="75" y2="-45" stroke="rgba(34,211,238,0.3)" stroke-width="4.5"/>
+    <circle cx="0" cy="0" r="9" fill="#22d3ee" opacity="0.5"/>
+  </g>
+  <!-- 星光 -->
+  <g opacity="0.5">
+    <circle cx="900" cy="300" r="4.5" fill="#22d3ee" filter="url(#glow)"/>
+    <circle cx="1440" cy="540" r="6" fill="#818cf8" filter="url(#glow)"/>
+    <circle cx="1770" cy="255" r="6" fill="#34d399" filter="url(#glow)"/>
+    <circle cx="600" cy="1140" r="4.5" fill="#34d399" filter="url(#glow)"/>
+  </g>
+  <!-- 标签 -->
+  <text x="1200" y="1230" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="45" font-weight="700" fill="url(#gSunset)" opacity="0.55" letter-spacing="24">TRENDING NOW</text>
+  <line x1="1005" y1="1254" x2="1395" y2="1254" stroke="url(#gSunset)" stroke-width="1.5" opacity="0.2"/>
+</svg>
